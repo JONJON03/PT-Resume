@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ACT 1 IT 55 - Aljon G. Dimalanta</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body {
+      background-color: #fffcfb;
+    }
+
+    h1, h2 {
+      color: #1b3c53;
+    }
+
+    section {
+      background-color: #d2c1b6;
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+      margin-bottom: 20px;
+    }
+
+    .download-button {
+      background-color: #3498db;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-size: 16px;
+      display: inline-block;
+    }
+
+    .download-button:hover {
+      background-color: #2980b9;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container my-4 text-center">
+    <img src="ALJON_PHOTO.png" alt="ALJON_PHOTO" width="200" height="200" class="rounded-circle mb-3" />
+    <h1>Aljon G. Dimalanta</h1>
+    <p>I am a 3rd-year Information Technology student at Dominican College of Tarlac.</p>
+  </div>
+
+  <div class="container">
+    <section>
+      <h2>📖 About Me</h2>
+      <p>I am a College Student in the Dominican CSS Department.</p>
+    </section>
+
+    <div class="container">
+    <section>
+      <h2>🧑‍💼 Professional Summary</h2>
+      <p>Motivated 3rd-year Information Technology student with a strong interest in learning and growing within the IT field. 
+        Known for being dependable, organized, and eager to support team tasks and projects. 
+        Able to adapt quickly to new tools and environments. 
+        Looking for opportunities to gain hands-on experience and develop practical skills in a real-world setting.</p>
+    </section>
+
+    <section>
+      <div class="accordion" id="infoAccordion">
+        <!-- Education -->
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingEducation">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseEducation" aria-expanded="true" aria-controls="collapseEducation">
+              🎓 Education
+            </button>
+          </h2>
+          <div id="collapseEducation" class="accordion-collapse collapse" aria-labelledby="headingEducation" data-bs-parent="#infoAccordion">
+            <div class="accordion-body">
+              <ul class="list-group">
+                <li class="list-group-item"><strong>Tertiary:</strong> Dominican College of Tarlac</li>
+                <li class="list-group-item"><strong>Secondary:</strong> Capas High School</li>
+                <li class="list-group-item"><strong>Primary:</strong> Dolores Elementary School</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skills -->
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingSkills">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSkills" aria-expanded="false" aria-controls="collapseSkills">
+              🛠️ Skills
+            </button>
+          </h2>
+          <div id="collapseSkills" class="accordion-collapse collapse" aria-labelledby="headingSkills" data-bs-parent="#infoAccordion">
+            <div class="accordion-body">
+              <ul class="list-group">
+                <li class="list-group-item">✔️ Time Management Skills</li>
+                <li class="list-group-item">✔️ Good Listener</li>
+                <li class="list-group-item">✔️ Organizational Skill</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- ✅ Achievements -->
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingAchievements">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAchievements" aria-expanded="false" aria-controls="collapseAchievements">
+              🏆 Achievements
+            </button>
+          </h2>
+          <div id="collapseAchievements" class="accordion-collapse collapse" aria-labelledby="headingAchievements" data-bs-parent="#infoAccordion">
+            <div class="accordion-body">
+              <ul class="list-group">
+                <li class="list-group-item">🥇 With Honors - Grade 12</li>
+                <li class="list-group-item">🏅 Best in Research - (SY 2021-2022)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact -->
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingContact">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseContact" aria-expanded="false" aria-controls="collapseContact">
+              📞 Contact Me
+            </button>
+          </h2>
+          <div id="collapseContact" class="accordion-collapse collapse" aria-labelledby="headingContact" data-bs-parent="#infoAccordion">
+            <div class="accordion-body">
+              <ul class="list-group">
+                <li class="list-group-item"><strong>Cellphone:</strong> 0976-088-0056</li>
+                <li class="list-group-item"><strong>Email:</strong> dimalantaaljon226@gmail.com</li>
+              </ul>
+            </div>
+          </div>
+        </div> 
+      </div>
+    </section>
+
+    <section class="comment-section">
+      <h2>💬 Comments</h2>
+      <form class="comment-form" onsubmit="addComment(event)">
+        <input type="text" id="name" class="form-control" placeholder="Your Name" required />
+        <textarea id="comment" class="form-control" rows="3" placeholder="Your Comment" required></textarea>
+        <button type="submit" class="btn btn-primary mt-2">Submit</button>
+      </form>
+      <div class="comments mt-3" id="comments"></div>
+    </section>
+
+    <div class="text-center mt-4">
+      <a href="https://1drv.ms/b/c/39215de14577ef84/EdiaBHCcUxpOpE7-V4vaCQ0BI5ysVYHw1RPXYXaHG9HKxw?e=3YlygY"
+         class="download-button" target="_blank" download>Download Resume</a>
+    </div>
+  </div>
+
+  <script>
+    function addComment(event) {
+      event.preventDefault();
+      const name = document.getElementById('name').value;
+      const comment = document.getElementById('comment').value;
+      const commentBox = document.getElementById('comments');
+      const newComment = document.createElement('div');
+      newComment.classList.add('border', 'rounded', 'p-2', 'mb-2', 'bg-light');
+      newComment.innerHTML = `<strong>${name}</strong><br>${comment}`;
+      commentBox.appendChild(newComment);
+      event.target.reset();
+    }
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
